@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install @react-native-async-storage/async-storage)",
+      "Bash(npm install react-native-maps)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
